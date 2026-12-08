@@ -1,1 +1,6 @@
 mysql-connector-python>=9.0,<11
+numpy
+pandas
+matplotlib
+scipy
+statsmodels
