@@ -1,0 +1,2 @@
+experiment_name,data_type,sample_size_per_group,control_conversion,treatment_conversion,absolute_lift_pp,relative_lift_pct,z_statistic,p_value,ci_lower_pp,ci_upper_pp,purchase_lift_pp,purchase_p_value,srm_p_value,decision
+Add-to-cart CTA optimization,Simulated,9189,0.14582653172271193,0.1685711176406573,2.274458591794537,15.597014925373138,4.23555132651829,2.2799161643909036e-05,1.2222407540542624,3.326525857823616,0.48971596474045065,0.020459170490821223,1.0,Positive simulated primary result. Recommend a real controlled experiment and further guardrail validation.

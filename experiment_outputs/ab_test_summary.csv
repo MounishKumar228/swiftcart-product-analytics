@@ -1,0 +1,3 @@
+variant,users,cart_users,purchasing_users,cart_conversion_rate,purchase_conversion_rate
+Control,9189,1340,170,0.14582653172271193,0.018500380890194797
+Treatment,9189,1549,215,0.1685711176406573,0.023397540537599303
